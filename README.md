@@ -1,7 +1,7 @@
 # Validação de Depósito — isPositive
 
 ID: FIN-DEP-001  
-Título: Validação de valores de depósito positivos antes da transação
+Validação de valores de depósito positivos antes da transação
 
 ## Visão Geral
 Função para validar valores de depósito. Garante que só valores numéricos maiores que zero sejam aceitos antes de seguir com a transação.
@@ -50,5 +50,6 @@ isPositive('10'); // Error('A entrada deve ser um número')
   - Alternativa direta: `node validatePositiveAmount.test.js`
 - Saída esperada:
   - `Todos os testes passaram ✅`
+
 
 ## Estrutura do Projeto
